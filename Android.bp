@@ -545,6 +545,64 @@ cc_prebuilt_library_shared {
     system_ext_specific: true,
 }
 
+cc_prebuilt_library_shared {
+    name: "libHwAudio_dcvdec_nicepool",
+    stem: "libHwAudio_dcvdec",
+    owner: "freebox",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/odm/lib/nicepool/libHwAudio_dcvdec.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "liblog",
+                "libm",
+                "libc++",
+                "libc",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    relative_install_path: "nicepool",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libHwAudio_dtshd_nicepool",
+    stem: "libHwAudio_dtshd",
+    owner: "freebox",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/odm/lib/nicepool/libHwAudio_dtshd.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    relative_install_path: "nicepool",
+    prefer: true,
+    device_specific: true,
+}
+
 android_app_import {
     name: "droidlogic-res",
     owner: "freebox",

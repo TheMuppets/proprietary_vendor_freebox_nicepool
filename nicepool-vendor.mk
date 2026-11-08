@@ -88,6 +88,8 @@ PRODUCT_PACKAGES += \
     libsubtitlebinder \
     libvendorfont \
     vendor.amlogic.hardware.subtitleserver@1.0 \
+    libHwAudio_dcvdec_nicepool \
+    libHwAudio_dtshd_nicepool \
     droidlogic-res \
     droidlogic-tv \
     droidlogic \
