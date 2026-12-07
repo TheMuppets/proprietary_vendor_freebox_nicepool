@@ -32,6 +32,7 @@ PRODUCT_COPY_FILES += \
     vendor/freebox/nicepool/proprietary/vendor/etc/init/android.hardware.drm@1.4-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.4-service.widevine.rc \
     vendor/freebox/nicepool/proprietary/vendor/etc/init/hdcp_tx22.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hdcp_tx22.rc \
     vendor/freebox/nicepool/proprietary/vendor/etc/init/init.hbg.remote.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.hbg.remote.rc \
+    vendor/freebox/nicepool/proprietary/vendor/etc/init/subtitleserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/subtitleserver.rc \
     vendor/freebox/nicepool/proprietary/vendor/etc/init/tee-supplicant.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tee-supplicant.rc \
     vendor/freebox/nicepool/proprietary/vendor/etc/init/tee_hdcp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tee_hdcp.rc \
     vendor/freebox/nicepool/proprietary/vendor/etc/init/tee_key_inject.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tee_key_inject.rc \
@@ -97,6 +98,7 @@ PRODUCT_PACKAGES += \
     hdcp_tx22 \
     android.hardware.drm@1.4-service.playready \
     android.hardware.drm@1.4-service.widevine \
+    subtitleserver \
     tee-supplicant \
     tee_hdcp \
     tee_key_inject \

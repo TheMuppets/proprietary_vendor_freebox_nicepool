@@ -714,6 +714,45 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
+    name: "subtitleserver",
+    owner: "freebox",
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/bin/hw/subtitleserver",
+            ],
+            shared_libs: [
+                "libhidlmemory",
+                "libbinder",
+                "liblog",
+                "libcutils",
+                "libutils",
+                "libutilscallstack",
+                "libbase",
+                "libhidlbase",
+                "libhidltransport",
+                "libhwbinder",
+                "libfmq",
+                "vendor.amlogic.hardware.subtitleserver@1.0_vendor",
+                "android.hidl.allocator@1.0",
+                "android.hidl.memory@1.0",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
     name: "tee-supplicant",
     owner: "freebox",
     target: {
