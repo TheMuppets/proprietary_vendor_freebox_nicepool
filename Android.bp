@@ -223,7 +223,7 @@ cc_prebuilt_library_shared {
                 "vendor.amlogic.hardware.subtitleserver@1.0_vendor",
                 "android.hidl.memory@1.0",
                 "libbase",
-                "libvendorfont",
+                "libvendorfont_vendor",
                 "libhidlbase",
                 "libhidlmemory",
                 "libhidltransport",
